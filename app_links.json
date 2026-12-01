@@ -1,6 +1,7 @@
 {
   "toolbox": [
     { "icon": "📄", "name": "字幕格式转换", "url": "https://subtitleconverters.com/conversions/" },
+    { "icon": "🔄️", "name": "MP3转换器", "url": "https://www.freeconvert.com/zh-CN/mp3-converter" },
     { "icon": "🎵", "name": "海绵AI免费音乐制作", "url": "https://www.haimian.com/" },
     { "icon": "📺", "name": "B站视频下载", "url": "https://snapany.com/zh/bilibili" },
     { "icon": "✏️", "name": "在线字幕编辑器", "url": "https://editsub.com/zh/edit" },

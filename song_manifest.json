@@ -3,7 +3,7 @@
   "baseUrl": "https://satoko-ashe.github.io/music/",
   "songs": [
     {
-      "id": "b62kenw0gv06e",
+      "id": "1o6aicqj1s8bl",
       "title": "无到",
       "coverArtist": "Xstudio_AI",
       "audio": "https://mp3tourl.com/audio/1791916056372-869ce0ac-4e4c-4220-8bef-c063183987c0.mp3",
@@ -28,12 +28,12 @@
       ]
     },
     {
-      "id": "xczuwo3vh4c20",
+      "id": "cg4ys8yd89llz",
       "title": "帝王庙",
       "coverArtist": "Xstudio_AI",
       "audio": "https://mp3tourl.com/audio/1792105533225-8b437ed3-9d1e-4e29-a69a-677f964ceeda.mp3",
       "instrumental": "https://mp3tourl.com/audio/1792358621921-2e034539-3f23-44aa-9c3e-27e525ea006b.mp3",
-      "midi": "k-song-tuner/midi/diuangbhiê.mid",
+      "midi": "k-song-tuner/midi/duangb.mid",
       "cover": "https://file.uhsea.com/2610/daa670150ce7040a5c7c5ad0006bfa69X5.png",
       "lyric": "https://satoko-ashe.github.io/music/lyrics/帝王庙.srt",
       "originalTitle": "春庭雪",
@@ -54,7 +54,7 @@
       ]
     },
     {
-      "id": "dyl6lipmc96f5",
+      "id": "2fkf4l3k6xyfw",
       "title": "九幺幺事变",
       "coverArtist": "Xstudio_AI",
       "audio": "https://mp3tourl.com/audio/1792085839011-cd2b948b-b219-4925-a20a-ea083a2bfd47.mp3",
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "id": "qgpg3ggmuldk6",
+      "id": "1nx4bsnf2ug1r",
       "title": "命理",
       "coverArtist": "Xstudio_AI",
       "audio": "https://mp3tourl.com/audio/1792093549137-8d094f7b-3dfc-4136-ac0e-0bfb84ae1114.mp3",
@@ -100,7 +100,7 @@
       ]
     },
     {
-      "id": "sx5tpvzyu27tw",
+      "id": "fb09q2vjfm3w1",
       "title": "孤城",
       "coverArtist": "Xstudio_AI",
       "audio": "https://mp3tourl.com/audio/1792092305374-2a49d54d-e00c-4ffb-9cee-ea56383dd95d.mp3",
@@ -124,11 +124,11 @@
       ]
     },
     {
-      "id": "n5f9h220y29b3",
+      "id": "mc8s5x1m74c04",
       "title": "暝舞",
       "coverArtist": "Xstudio_AI",
       "audio": "https://mp3tourl.com/audio/1792087484563-522136f1-ddc4-4b98-b324-65aca223f0b6.mp3",
-      "midi": "k-song-tuner/midi/mênbhu.mid",
+      "midi": "k-song-tuner/midi/mbhu.mid",
       "cover": "https://file.uhsea.com/2610/a89e9e04b0f2c30b4b7b455326381c06H3.jpg",
       "lyric": "https://satoko-ashe.github.io/music/lyrics/暝舞.srt",
       "originalTitle": "越南神曲Dạ Vũ（夜舞）",
@@ -148,7 +148,7 @@
       ]
     },
     {
-      "id": "y1ujww57s2ne4",
+      "id": "zvoufp05m0vm3",
       "title": "只是岂爱",
       "coverArtist": "Xstudio_AI",
       "audio": "https://mp3tourl.com/audio/1792080640597-314c81aa-43a0-419d-b3ac-8007dfa3afd2.mp3",
@@ -172,7 +172,7 @@
       ]
     },
     {
-      "id": "7tkamt7fm1mbz",
+      "id": "o8co7k6n5bybo",
       "title": "过番垂帑",
       "coverArtist": "Xstudio_AI",
       "audio": "https://mp3tourl.com/audio/1792086612588-df76e539-1f43-4164-a3fc-313821c4d823.mp3",
@@ -196,7 +196,7 @@
       ]
     },
     {
-      "id": "prj8u96uz8nhd",
+      "id": "x0r4p1p5sewue",
       "title": "月下炰荼",
       "coverArtist": "Xstudio_AI",
       "audio": "https://mp3tourl.com/audio/1792092889996-d3fc7b14-3b14-4a52-8253-8ccad581a96e.mp3",
@@ -222,7 +222,7 @@
       ]
     },
     {
-      "id": "exr248tl27b7x",
+      "id": "8h2sgm9s60o33",
       "title": "主人",
       "coverArtist": "Xstudio_AI",
       "audio": "https://mp3tourl.com/audio/1792357641071-d67675bb-66c5-4d61-8c42-48a416192a96.mp3",
@@ -234,6 +234,8 @@
       "lyricist": "B站_金瓯阿舍",
       "composer": "钱雷",
       "intro": "主人 zu2 ring5——电影《流浪地球2》主题曲",
+      "audioLanzouUrl": "https://wwbpm.lanzoue.com/i9j0v4i1nftg",
+      "audioLanzouPwd": "2026",
       "instrumentalLanzouUrl": "https://wwbpm.lanzoue.com/iohl34chkoxg",
       "instrumentalLanzouPwd": "2026",
       "tags": [
@@ -241,6 +243,30 @@
         "翻唱",
         "电影",
         "OST"
+      ]
+    },
+    {
+      "id": "pc35qrqecc7e7",
+      "title": "空心",
+      "coverArtist": "黄霄雲&刘端端",
+      "audio": "https://file.uhsea.com/2612/861b344e218ca49ed9c21774f77f90f6QS.mp3",
+      "vocal": "https://file.uhsea.com/2612/0600c432ca2fe7e7ddf917261b10e256DY.mp3",
+      "instrumental": "https://file.uhsea.com/2612/dbee96a878360ad8456912477b458ed0PR.mp3",
+      "midi": "k-song-tuner/midi/kongxin.mid",
+      "cover": "https://file.uhsea.com/2612/bea42ed03fca27dec3372b3442c4f6858H.jpg",
+      "lyric": "https://satoko-ashe.github.io/music/lyrics/空心.srt",
+      "originalTitle": "空心",
+      "originalArtist": "G.Z光泽",
+      "lyricist": "姚若龙",
+      "composer": "G.Z光泽",
+      "intro": "收录于专辑《天赐的声音第七季 第6期》",
+      "audioLanzouUrl": "https://wwbpm.lanzoue.com/iCwH54i1nauh",
+      "audioLanzouPwd": "2026",
+      "instrumentalLanzouUrl": "https://wwbpm.lanzoue.com/i76Ge4i1ns5a",
+      "instrumentalLanzouPwd": "2026",
+      "mvUrl": "https://www.bilibili.com/video/BV1mXg66sEbp/?spm_id_from=333.337.search-card.all.click&vd_source=ffb832c40aa6a31f4a357fdf3142abb1",
+      "tags": [
+        "翻唱"
       ]
     }
   ]
